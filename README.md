@@ -2,7 +2,7 @@
 
 **Сайты, Telegram-боты и Python/API-автоматизация.** Принимаю отдельные заказы и рассматриваю удалённую работу.
 
-[Портфолио](https://votsie.github.io/) · [Обсудить задачу в Telegram](https://t.me/votsi_e) · [Почта](mailto:aafeklisto@gmail.com)
+[Портфолио](https://votsi.ru/) · [Обсудить задачу в Telegram](https://t.me/votsi_e) · [Почта](mailto:aafeklisto@gmail.com)
 
 ## Что могу сделать
 
@@ -37,4 +37,4 @@
 
 ---
 
-**Available for remote projects:** websites and web fixes, Telegram bots, Python/API integrations and AI automation. See the [portfolio](https://votsie.github.io/) or [send a project brief](https://t.me/votsi_e).
+**Available for remote projects:** websites and web fixes, Telegram bots, Python/API integrations and AI automation. See the [portfolio](https://votsi.ru/) or [send a project brief](https://t.me/votsi_e).
