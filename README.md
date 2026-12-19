@@ -23,7 +23,7 @@
 | [FTP Sync](https://github.com/votsie/FTP_SYNC) | Фоновая синхронизация файлов для Windows, REST-интерфейс и восстановление процесса через watchdog. Python, FastAPI, pyftpdlib. |
 | [EIFA VPN](https://github.com/votsie/eifavpn-backend) | Django backend для подписок и оплаты; [React frontend](https://github.com/votsie/eifavpn-frontend) для Telegram Mini App. |
 
-Кейс веб-разработки: **EIFASTORE**, магазин цифровых товаров. Развиваю frontend, backend и автоматизацию продаж. Описание закрытого проекта доступно в [портфолио](https://votsie.github.io/).
+Кейс веб-разработки: **EIFASTORE**, магазин цифровых товаров. Развиваю frontend, backend и автоматизацию продаж. Описание закрытого проекта доступно в [личном портфолио](https://votsie.github.io/).
 
 ## Опыт и технологии
 
